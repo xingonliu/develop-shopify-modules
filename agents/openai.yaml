@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shopify Theme Development"
+  short_description: "Shopify theme modules and scoped validation"
+  default_prompt: "Use $develop-shopify-modules to implement this Shopify theme change and complete the requested validation."
